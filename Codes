@@ -1,0 +1,67 @@
+{
+  "project_name": "Aashna HR Assistant Chatbot",
+  "type": "Web-based Chatbot",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+
+  "overview": "Aashna HR Assistant is a lightweight web-based chatbot designed to simulate basic HR interactions. It assists users with common HR-related queries such as leave applications, salary details, and job-related questions without using any backend or external APIs.",
+
+  "features": [
+    "Interactive chat interface",
+    "Send messages via button or Enter key",
+    "Automated bot responses",
+    "Fast response simulation using setTimeout",
+    "Clean and responsive UI design",
+    "HR-focused predefined responses"
+  ],
+
+  "how_it_works": {
+    "step_1": "User types a message in the input box",
+    "step_2": "sendMessage() function captures the input",
+    "step_3": "Message is displayed in the chat window",
+    "step_4": "Bot response is generated using getBotResponse()",
+    "step_5": "Response is shown after a short delay to simulate real interaction"
+  },
+
+  "project_structure": {
+    "root": "Aashna-HR-Assistant-Chatbot",
+    "files": [
+      "index.html",
+      "style.css",
+      "script.js"
+    ]
+  },
+
+  "use_cases": [
+    "Leave application queries",
+    "Salary-related questions",
+    "HR policy guidance",
+    "General job-related queries"
+  ],
+
+  "limitations": [
+    "No backend integration",
+    "Limited to predefined responses",
+    "No real-time HR database connectivity"
+  ],
+
+  "future_enhancements": [
+    "Integrate with backend APIs",
+    "Add NLP for better understanding",
+    "Connect with real HR database",
+    "Enable user authentication",
+    "Deploy as a full-stack application"
+  ],
+
+  "usage": [
+    "Download or clone the project",
+    "Open index.html in a browser",
+    "Start interacting with the chatbot"
+  ],
+
+  "author": "Aashna",
+  "license": "MIT License"
+}
